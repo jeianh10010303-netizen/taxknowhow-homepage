@@ -590,3 +590,5 @@ button.cal-cell { border: 0; border-right: 1px solid var(--line); border-bottom:
 @media print { .print-only { display: block !important; margin-bottom: 8px; } }
 
 .avatar-photo { display: block; object-fit: cover; object-position: center 22%; background: var(--gold-soft); padding: 0; }
+
+.brand-logo { border-radius: 10px; object-fit: contain; background: #fff; box-shadow: 0 0 0 1px rgba(16,42,67,.08); }
