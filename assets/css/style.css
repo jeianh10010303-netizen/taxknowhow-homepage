@@ -588,3 +588,5 @@ button.cal-cell { border: 0; border-right: 1px solid var(--line); border-bottom:
 /* 인쇄 전용 요소 */
 .print-only { display: none; }
 @media print { .print-only { display: block !important; margin-bottom: 8px; } }
+
+.avatar-photo { display: block; object-fit: cover; object-position: center 22%; background: var(--gold-soft); padding: 0; }
