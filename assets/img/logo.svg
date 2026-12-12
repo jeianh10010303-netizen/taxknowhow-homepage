@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 300 60" role="img" aria-label="TAX KNOW-HOW 제이앤에이치세무회계">
+  <g transform="translate(2 6) scale(.9167)"><rect width="48" height="48" rx="12" fill="#102A43"/><rect x=".75" y=".75" width="46.5" height="46.5" rx="11.25" fill="none" stroke="#B89352" stroke-opacity=".55" stroke-width="1.5"/><path d="M13 15h22M24 15v19" stroke="#FAF9F6" stroke-width="4.5" stroke-linecap="round"/><path d="M29 33l3.2 3.2L39 28" stroke="#B89352" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text x="60" y="30" font-family="Pretendard, 'Malgun Gothic', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="1.4" fill="#102A43">TAX <tspan fill="#B89352">KNOW</tspan>-HOW</text>
+  <text x="61" y="49" font-family="Pretendard, 'Malgun Gothic', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#52606D">제이앤에이치세무회계</text>
+</svg>
